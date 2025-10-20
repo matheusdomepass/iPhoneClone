@@ -4,7 +4,7 @@ Um projeto de estudo recriando a página oficial do **iPhone 13**, desenvolvido 
 
 ---
 
-## 🚀 Tecnologias utilizadas
+Tecnologias utilizadas
 
 - HTML5  
 - CSS3  
