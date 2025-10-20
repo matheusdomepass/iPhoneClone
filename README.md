@@ -4,13 +4,13 @@ Um projeto de estudo recriando a página oficial do **iPhone 13**, desenvolvido 
 
 ---
 
-Tecnologias utilizadas
+**Tecnologias utilizadas**
 
 - HTML5  
 - CSS3  
 - JavaScript
 
-  Objetivo do projeto
+**Objetivo do projeto**
 
 Este projeto foi criado com o objetivo de **praticar conceitos de front-end**, como:
 - Estruturação semântica com HTML  
